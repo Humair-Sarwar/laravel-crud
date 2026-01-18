@@ -1,0 +1,239 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main-body{
+    background-color: rgb(240, 240, 240);
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto auto;
+    
+}
+
+.heading-text{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    padding: 20px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+
+.h3-heading{
+    font-size: 25px;
+    text-align: center;
+}
+
+
+.add-scr{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-primary{
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    background-color: #1368f2;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+.table-design {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.table-design thead {
+    background-color: #2c3e50;
+    color: #ffffff;
+}
+
+.table-design th,
+.table-design td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #dddddd;
+}
+
+.table-design tbody tr:hover {
+    background-color: #f2f2f2;
+}
+
+.table-design tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+/* Action buttons */
+.action-btn {
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    margin-right: 5px;
+    display: inline-block;
+}
+
+.btn-edit {
+    background-color: #3498db;
+    color: #fff;
+}
+
+.btn-delete {
+    background-color: #e74c3c;
+    color: #fff;
+}
+
+.btn-view {
+    background-color: #f1c40f;
+    color: #000;
+}
+
+.action-btn:hover {
+    opacity: 0.85;
+}
+
+
+
+
+.blog-card {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 24px 28px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.blog-card h2 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 24px;
+    color: #1f2937;
+    letter-spacing: 0.5px;
+}
+
+/* Rows */
+.blog-row {
+    display: flex;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.blog-row:last-child {
+    border-bottom: none;
+}
+
+/* Labels & values */
+.blog-label {
+    width: 35%;
+    font-weight: 600;
+    color: #4b5563;
+}
+
+.blog-value {
+    width: 65%;
+    color: #111827;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .blog-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .blog-label {
+        width: 100%;
+        margin-bottom: 4px;
+    }
+
+    .blog-value {
+        width: 100%;
+    }
+}
+
+
+
+
+
+.form-card {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 24px 28px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.form-card h2 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #1f2937;
+}
+
+/* Form layout */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* Submit button */
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #3b82f6;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.btn-submit:hover {
+    background-color: #2563eb;
+}
